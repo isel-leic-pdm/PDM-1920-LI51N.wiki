@@ -5,9 +5,9 @@
 - [Notícias](Notícias)
 - [Sumários](Sumários)
 - [Avaliação](Avaliação)
-- [Bibliografia](Bibliografia e Ferramentas)
+- [Bibliografia e Ferramentas](Bibliografia)
 - Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
-  - [Página da Unidade CUrricular](https://1920moodle.isel.pt/course/view.php?id=4341)
+  - [Página da Unidade Curricular](https://1920moodle.isel.pt/course/view.php?id=4341)
   - [Página da da turma LI51N](https://1920moodle.isel.pt/course/view.php?id=4340)
 
 ## Docente

@@ -1,6 +1,7 @@
 - [Aula 01 - Apresentação](#aula-01---apresenta%c3%a7%c3%a3o)
 - [Aula 02 - Kotlin](#aula-02---kotlin)
 - [Aula 03 - Implementação de um avaliador de expressões em Kotlin](#aula-03---implementa%c3%a7%c3%a3o-de-um-avaliador-de-express%c3%b5es-em-kotlin)
+- [Aula 04 - Laboratório](#aula-04---laborat%c3%b3rio)
 
 ---
 
@@ -68,3 +69,12 @@ _18-09-2019 (20:00/23h00 - G.0.08)_
 - [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/24bfd7d6a4d3b920bbea0a8d2496cb9e416616e4)
 
 ---
+
+# Aula 04 - Laboratório
+
+_20-09-2019 (18:30/20h00 - G.2.07)_
+
+Aula de laboratório. Resolução dos [Kotlin Koans](https://play.kotlinlang.org/koans/)
+
+---
+

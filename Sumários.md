@@ -2,6 +2,7 @@
 - [Aula 02 - Kotlin](#aula-02---kotlin)
 - [Aula 03 - Implementação de um avaliador de expressões em Kotlin](#aula-03---implementa%c3%a7%c3%a3o-de-um-avaliador-de-express%c3%b5es-em-kotlin)
 - [Aula 04 - Laboratório](#aula-04---laborat%c3%b3rio)
+- [Aula 05 - Android Intro](#aula-05---android-intro)
 
 ---
 
@@ -64,6 +65,8 @@ _18-09-2019 (20:00/23h00 - G.0.08)_
     - No caso  de `+ 3 4 * + 7 2 5` tem o resultado 7 porque a avaliação termina com apenas `+ 3 4`. 
     - A expressão `* 3 4 + 4` dá 12. A avaliação termina com `* 3 4`. Se por outro lado tivéssemos. `+ * 3 4 4` daria 16 `<=>` `(3 x 4) + 4`.
 
+---
+
 **Recursos**
 
 - [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/24bfd7d6a4d3b920bbea0a8d2496cb9e416616e4)
@@ -75,6 +78,43 @@ _18-09-2019 (20:00/23h00 - G.0.08)_
 _20-09-2019 (18:30/20h00 - G.2.07)_
 
 Aula de laboratório. Resolução dos [Kotlin Koans](https://play.kotlinlang.org/koans/)
+
+---
+
+# Aula 05 - Android Intro
+
+_25-09-2019 (20:00/23h00 - G.0.08)_
+
+- _Basic parts_: Manifest, Main Activity e Gradle build
+- `Activity`:
+  - **visual** + **comportamento**
+  - _UI Component_ (subclasse de `Context`)
+  - Visual (`src/main/res/layout/...xml`) + comportamento (`src/main/java`)
+  - Analogia ao _front-end_ Web: visual (HTML e CSS) + comportamento (Javascript)
+  - Ciclo de vida, i.e. `Created`, `Started` (visível), `Resumed` (primeiro plano), `Paused`, `Stopped`, etc
+  - Métodos "gancho", i.e. `onCreated()`, `onStarted()`, etc
+
+  - São iniciadas por instâncias de `Intent`
+- `Intent`:
+  - mensagem assíncrona;
+  - ligação entre componentes (e.g. _Activities_)
+  - _Main Activity_ `<--` `intent.action.MAIN`
+- UI = _Layouts_ + _Widgets_:
+  - _Layouts_ = `ViewGroup` objects = _widget containers_
+  - _Widgets_ = `View objects` = UI components e.g. botões, caixas de texto, etc
+- `ConstraintLayout`
+- _Android Studio Layout Editor_ `--->` `activity_...xml`
+- `R` - classe gerada dinamicamente com constantes dos identificadores (e.g. `R.id.buttonSend`)
+- Eventos e _Listeners_ -- `view.setOnClickListener(View -> Unit)`
+- `findViewById(@IdRes int id)`
+  - Em kotlin esta chamada não é necessária uma vez que existem propriedades de extensão como o mesmo nome do id de cada View do layout da Activity
+
+---
+
+**Recursos**
+  
+- [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/cf6f7ad3f3bf962b4fb173686a885d8fc6a1f15f)
+- [Build your first App in Android](https://developer.android.com/training/basics/firstapp)
 
 ---
 

@@ -3,6 +3,7 @@
 - [Aula 03 - Implementação de um avaliador de expressões em Kotlin](#aula-03---implementa%c3%a7%c3%a3o-de-um-avaliador-de-express%c3%b5es-em-kotlin)
 - [Aula 04 - Laboratório](#aula-04---laborat%c3%b3rio)
 - [Aula 05 - Android Intro](#aula-05---android-intro)
+- [Aula 06 - Ciclo de vida de uma Activity. Suporte para internacionalização](#aula-06---ciclo-de-vida-de-uma-activity-suporte-para-internacionaliza%c3%a7%c3%a3o)
 
 ---
 
@@ -116,5 +117,24 @@ _25-09-2019 (20:00/23h00 - G.0.08)_
 - [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/cf6f7ad3f3bf962b4fb173686a885d8fc6a1f15f)
 - [Build your first App in Android](https://developer.android.com/training/basics/firstapp)
 
+---
+
+# Aula 06 - Ciclo de vida de uma Activity. Suporte para internacionalização
+
+_27-09-2019 (18:30/20h00 - G.2.07)_
+
+- `Activity`: ciclo de vida
+  - _demo_: _logging lifecycle state transitions_ e.g. `override fun onStart(){...}`
+
+- Suporte para internacionalização em aplicações Android. 
+
+---
+
+**Recursos**
+  
+- [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/c1e4eca47053f9aff1e88046f6ddf0a0aa3195db)
+- [Understand the Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle)
+- [Support different languages and cultures](https://developer.android.com/training/basics/supporting-devices/languages)
+  
 ---
 

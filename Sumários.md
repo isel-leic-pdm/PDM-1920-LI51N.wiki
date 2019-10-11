@@ -4,6 +4,7 @@
 - [Aula 04 - Laboratório](#aula-04---laborat%c3%b3rio)
 - [Aula 05 - Android Intro](#aula-05---android-intro)
 - [Aula 06 - Ciclo de vida de uma Activity. Suporte para internacionalização](#aula-06---ciclo-de-vida-de-uma-activity-suporte-para-internacionaliza%c3%a7%c3%a3o)
+- [Aula 07 - _Lifecycle-Aware Components_. *Custom Views*. *Explicit Intens*](#aula-07---lifecycle-aware-components-custom-views-explicit-intens)
 
 ---
 
@@ -132,9 +133,54 @@ _27-09-2019 (18:30/20h00 - G.2.07)_
 
 **Recursos**
   
-- [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/c1e4eca47053f9aff1e88046f6ddf0a0aa3195db)
+- [Código da aula]()
 - [Understand the Activity Lifecycle](https://developer.android.com/guide/components/activities/activity-lifecycle)
 - [Support different languages and cultures](https://developer.android.com/training/basics/supporting-devices/languages)
   
 ---
 
+# Aula 07 - _Lifecycle-Aware Components_. *Custom Views*. *Explicit Intens*
+
+_02-10-2019 (20:00/23h00 - G.0.08)_
+
+- Intercalação entre estados de _activities_ da mesma App.
+- _Lifecycle-Aware Components_ : 
+  - `LifecycleOwner` `---->` `LifecycleObserver`
+  - `myLifecycleOwner.getLifecycle().addObserver(MyObserver())`
+  - e.g. `@OnLifecycleEvent(Lifecycle.Event.ON_START)`
+
+---
+
+- `Intent` - representa uma mensagem assíncrona; ligação entre componentes (e.g. _Activities_)
+   - e.g. `Intent(this, DisplayMessageActivity::class.java)`:
+   - _Exlicit_: identifica o tipo da actividade a ser instanciada (`DisplayMessageActivity::class.java`)
+   - `putExtra(key, value)` e `getStringExtra(key)`
+- Iniciação de outra activity através de um Intent explícito `startActivity(intent)`
+- _Android Manifest_: `android:parentActivityName` `-->` navegação
+
+---
+
+- _Custom Views_:
+  - `constructor(context: Context, attrs: AttributeSet)`
+  - _custom drawing_: `onDraw(canvas: Canvas)` e `Paint`
+  - _interaction_: `override fun onTouchEvent(event: MotionEvent)`
+- Concepção da app `Scrible`:
+  - `ScribleView` `--->*` `Line`  `--->*` `XyPair`
+- Implementação de `ScribleView`:
+
+```kotlin
+val lines : MutableList<Line> = mutableListOf()
+var curr : Line? = null
+
+override fun onDraw(canvas: Canvas) = lines.forEach { it.draw(canvas) }
+override fun onTouchEvent(event: MotionEvent): Boolean { ... }
+```
+
+---
+
+**Recursos**
+  
+- [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/609c49e841538f348edd4e41a8fccd618e71602f)
+- [Handling Lifecycles with Lifecycle-Aware Components](https://developer.android.com/topic/libraries/architecture/lifecycle.html)
+  
+---

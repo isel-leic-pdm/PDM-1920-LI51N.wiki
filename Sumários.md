@@ -6,6 +6,7 @@
 - [Aula 06 - Ciclo de vida de uma Activity. Suporte para internacionalização](#aula-06---ciclo-de-vida-de-uma-activity-suporte-para-internacionaliza%c3%a7%c3%a3o)
 - [Aula 07 - _Lifecycle-Aware Components_. *Custom Views*. *Explicit Intens*](#aula-07---lifecycle-aware-components-custom-views-explicit-intens)
 - [Aula 08 - `onSaveInstanceState` e `Serializable` e `Parcelable`](#aula-08---onsaveinstancestate-e-serializable-e-parcelable)
+- [Aula 09 - Não houve aula](#aula-09---n%c3%a3o-houve-aula)
 
 ---
 
@@ -212,3 +213,10 @@ _04-09-2019 (18:30/20h00 - G.2.07)_
   
 ---
 
+# Aula 09 - Não houve aula
+
+_11-10-2019 (20:00/23h00 - G.0.08)_
+
+Não houve aula por impossibilidade do docente.
+
+---

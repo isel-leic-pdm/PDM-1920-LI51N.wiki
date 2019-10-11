@@ -5,6 +5,7 @@
 - [Aula 05 - Android Intro](#aula-05---android-intro)
 - [Aula 06 - Ciclo de vida de uma Activity. Suporte para internacionalização](#aula-06---ciclo-de-vida-de-uma-activity-suporte-para-internacionaliza%c3%a7%c3%a3o)
 - [Aula 07 - _Lifecycle-Aware Components_. *Custom Views*. *Explicit Intens*](#aula-07---lifecycle-aware-components-custom-views-explicit-intens)
+- [Aula 08 - `onSaveInstanceState` e `Serializable` e `Parcelable`](#aula-08---onsaveinstancestate-e-serializable-e-parcelable)
 
 ---
 
@@ -184,3 +185,30 @@ override fun onTouchEvent(event: MotionEvent): Boolean { ... }
 - [Handling Lifecycles with Lifecycle-Aware Components](https://developer.android.com/topic/libraries/architecture/lifecycle.html)
   
 ---
+
+# Aula 08 - `onSaveInstanceState` e `Serializable` e `Parcelable`
+
+_04-09-2019 (18:30/20h00 - G.2.07)_
+
+- `Activity` -- `onSaveInstanceState(Bundle)` e `onRestoreInstanceState(Bundle)`
+- `Bundle`:
+  - Pares chave--valor
+  - `put<Primitive>` ou `put<Primitive>Array`
+  - Instâncias de tipos complexos `=>` `Serializable` !!! Atenção aos custos !!!
+    - Alternativa `Parcelable`
+- Implementar `Serializable` em `Line` e `XyPair`
+- `View` -- `onSaveInstanceState(): Parcelable` e `onRestoreInstanceState(state: Parcelable)`
+- Implementar `Parcelable` em `Line` e `XyPair`: 
+  - `writeToParcel(dest: Parcel) : T`
+  - `Parcelable.Creator<T>` `::` `createFromParcel(source: Parcel) : T`
+  - `Parcelable.Creator<T>` `::` `newArray(int size) : Array<T>`
+
+---
+
+**Recursos**
+  
+- [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/2a495992c657500ec33bb5413ee9de8708e0291d)
+- [Parcelable](https://developer.android.com/reference/android/os/Parcelable)
+  
+---
+

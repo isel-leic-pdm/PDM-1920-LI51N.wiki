@@ -7,6 +7,7 @@
 - [Aula 07 - _Lifecycle-Aware Components_. *Custom Views*. *Explicit Intens*](#aula-07---lifecycle-aware-components-custom-views-explicit-intens)
 - [Aula 08 - `onSaveInstanceState` e `Serializable` e `Parcelable`](#aula-08---onsaveinstancestate-e-serializable-e-parcelable)
 - [Aula 09 - Não houve aula](#aula-09---n%c3%a3o-houve-aula)
+- [Aula 10 - View Model](#aula-10---view-model)
 
 ---
 
@@ -215,8 +216,36 @@ _04-09-2019 (18:30/20h00 - G.2.07)_
 
 # Aula 09 - Não houve aula
 
-_11-10-2019 (20:00/23h00 - G.0.08)_
+_09-10-2019 (20:00/23h00 - G.0.08)_
 
 Não houve aula por impossibilidade do docente.
 
 ---
+
+# Aula 10 - View Model
+
+_11-10-2019 (18:30/20h00 - G.2.07)_
+
+- *View Model*
+  - Manutenção de estado da User Interface (UI), tendo em consideração o cíclo de vida de um controlador de UI, tais como Activities ou Fragments.
+  - A instância de ViewModel mantém-se ativa até o [Lifecycle](https://developer.android.com/reference/androidx/lifecycle/Lifecycle.html) a que está associado cessar permanentemente.
+  - Implementação de um ViewModel:
+  
+  ```kotlin
+    class MainActivityViewModel : ViewModel() {
+    }
+  ```
+  
+  - Obtenção de uma instância de ViewModel: `ViewModelProviders.of(this)[MainActivityViewModel::class`
+
+- Exº Manutenção do estado de uma activity que contém um contador através de ViewModel
+
+---
+
+**Recursos**
+  
+- [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/a61cf0c400f2a1110a512527b64fbe74fc191919)
+- [View Model](https://developer.android.com/topic/libraries/architecture/viewmodel) 
+
+---
+

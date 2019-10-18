@@ -8,6 +8,7 @@
 - [Aula 08 - `onSaveInstanceState` e `Serializable` e `Parcelable`](#aula-08---onsaveinstancestate-e-serializable-e-parcelable)
 - [Aula 09 - Não houve aula](#aula-09---n%c3%a3o-houve-aula)
 - [Aula 10 - View Model](#aula-10---view-model)
+- [Aula 11 - ViewModel (continuação). RecyclerView e biblioteca Volley](#aula-11---viewmodel-continua%c3%a7%c3%a3o-recyclerview-e-biblioteca-volley)
 
 ---
 
@@ -246,6 +247,73 @@ _11-10-2019 (18:30/20h00 - G.2.07)_
   
 - [Código da aula](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/a61cf0c400f2a1110a512527b64fbe74fc191919)
 - [View Model](https://developer.android.com/topic/libraries/architecture/viewmodel) 
+
+---
+
+# Aula 11 - ViewModel (continuação). RecyclerView e biblioteca Volley
+
+_16-10-2019 (20:00/23h00 - G.0.08)_
+
+- Manutenção de estado da aplicação Scrible através de ViewModel.
+
+---
+
+- `RecyclerView` --  1. _scrolling list_, 2. _large data sets_, 3. _data that frequently changes_
+- Dependência _gradle_: `'androidx.recyclerview:recyclerview:1.0.0'`
+- `RecyclerView`:
+  - _view holder object_:
+    - Um objeto por cada elemento visualizado
+    - Instância de `RecyclerView.ViewHolder`
+    - São instanciados apenas o número de _view holders_ necessários à UI
+  - _view holder objects_ -- geridos por _adapters_ -- instâncias de `RecyclerView.Adapter`.
+  - _adapter_ -- liga (_binds_) _view holders_ aos seus dados `--->` `onBindViewHolder()`
+- Implementação de `RecyclerView.Adapter`:
+  - `class <Name> : RecyclerView.Adapter<ViewHolder_Name>()`
+  - `override fun getItemCount()` -- número de elementos na fonte de dados
+  - `override fun onBindViewHolder(holder ...)` -- atribui dados ao `holder`
+  - `override fun onCreateViewHolder(parent ... )`:
+    1. Obtém a `View` correspondente a um _layout_
+    2. _Inflate parent_ com a `View` do ponto 1.
+    3. Instância e retorna um novo `ViewHolder`
+
+---
+
+- Implementação da App _GeniuZ_ para apresentação de informações da Last.fm Web API.
+- Utilização de `RecyclerView` com implementação de `ArtistAdapter` para dados só em memória (i.e. `Array<ArtistDto>`)
+- `LayoutManager` e `LinearLayoutManager`
+
+---
+
+- Android HTTP framework envolve várias ações:
+  1. Construção de um pedido HTTP
+  2. Execução
+  3. Obtenção da resposta
+  4. _Parsing_ _headers_ e _body_ e.g. JSON `=>` Objeto
+  5. Atualizar a UI.
+
+- _Volley_ - biblioteca HTTP para Android:
+  - `'com.android.volley:volley:1.1.1'`
+  - `RequestQueue` `---->*` `Request` 
+  - Gestão de _worker threads_
+  - Entrega a resposta de volta à _main thread_ ( `=>` actualização _safe_ da UI)
+  - `Volley.newRequestQueue(context)`
+  - `queue.add(request)`
+  - `StringRequest(Request.Method,<url>,Response.Listener<String>,Response.ErrorListener)`
+  - `AndroidManifest.xml`: `<uses-permission android:name="android.permission.INTERNET" />`
+  - Implementação de `LastfmWebApi` via _Volley_ com API baseada em _callbacks_
+
+- Problema: operações de IO, _parsing_ ou qq trabalho de _background_ não pode ocupar a _UI thread_
+  
+---
+
+**Recursos**
+  
+- [Código da aula]
+  - [Commit 1 - Scrible com ViewModel](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/576eb7e982f025a529885ba5b0f063f7fde98e0e)
+  - [Commit 2 - Recycler View](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/be74fdae7c5c65aacebd1da3f46fecd2fe43afa0)
+  - [Commit 3 - Volley](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/a0e8cbac2a6e8df14216880f69ceba5dc3d9a7b4)
+- [RecyclerView](https://developer.android.com/guide/topics/ui/layout/recyclerview) 
+- [Biblioteca Voley](https://developer.android.com/training/volley)
 
 ---
 

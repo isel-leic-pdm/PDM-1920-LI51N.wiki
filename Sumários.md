@@ -9,6 +9,7 @@
 - [Aula 09 - Não houve aula](#aula-09---n%c3%a3o-houve-aula)
 - [Aula 10 - View Model](#aula-10---view-model)
 - [Aula 11 - ViewModel (continuação). RecyclerView e biblioteca Volley](#aula-11---viewmodel-continua%c3%a7%c3%a3o-recyclerview-e-biblioteca-volley)
+- [Aula 12 - *Refactoring* dos projeto RecyclerView e Http](#aula-12---refactoring-dos-projeto-recyclerview-e-http)
 
 ---
 
@@ -317,3 +318,29 @@ _16-10-2019 (20:00/23h00 - G.0.08)_
 
 ---
 
+# Aula 12 - *Refactoring* dos projeto RecyclerView e Http
+
+_18-10-2019 (18:30/20h00 - G.2.07)_
+
+- Projeto RecyclerView *refactored*
+  - Create the interface `LastfmWebApi`
+  - Have a blocking (`LastfmWebApiBlocking`) and a non blocking (`LastfmWebApiImpl`) implementations
+
+- Observar o resultado de executar IO na _main thread_:
+  - Exemplo: pedido HTTP bloqueante via `URL` (`LastfmWebApiBlocking`)
+  - [NetworkOnMainThreadException](https://developer.android.com/reference/android/os/NetworkOnMainThreadException)
+- Distinção entre idioma Sync _versus_ Async:
+  - _Sync_: Resultado `=` Retorno do método `=>` Conclusão da execução do método
+  - _Async_: Resultado `!=` Retorno do método
+
+- Projeto Http *refactored*
+  - Isolar os o código que trata dos pedidos Http na classe `HttpRequests`
+  - A `MainActivity` passa a interagir diretamente com o ViewModel e não com a implementação de `LastfmWebApi`.
+
+---
+
+**Recursos**
+  
+- [Código da aula]
+  - [Commit 1](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/a77311be9fb9c4155e59a26520642a540152ff64)
+  - [Commit 2](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/03ba4f0e88e94ddf05de4c048304efba5010c3ae)

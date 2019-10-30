@@ -5,6 +5,7 @@
 - [Notícias](Notícias)
 - [Sumários](Sumários)
 - [Avaliação](Avaliação)
+- [Trabalho Prático](TrabalhoPrático)
 - [Bibliografia e Ferramentas](Bibliografia)
 - Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
   - [Página da Unidade Curricular](https://1920moodle.isel.pt/course/view.php?id=4341)

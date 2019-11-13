@@ -10,6 +10,7 @@
 - [Aula 10 - View Model](#aula-10---view-model)
 - [Aula 11 - ViewModel (continuação). RecyclerView e biblioteca Volley](#aula-11---viewmodel-continua%c3%a7%c3%a3o-recyclerview-e-biblioteca-volley)
 - [Aula 12 - *Refactoring* dos projeto RecyclerView e Http](#aula-12---refactoring-dos-projeto-recyclerview-e-http)
+- [Aula 13 - Aula prática](#aula-13---aula-pr%c3%a1tica)
 
 ---
 
@@ -344,3 +345,13 @@ _18-10-2019 (18:30/20h00 - G.2.07)_
 - [Código da aula]
   - [Commit 1](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/a77311be9fb9c4155e59a26520642a540152ff64)
   - [Commit 2](https://github.com/isel-leic-pdm/PDM-1920-LI51N/commit/03ba4f0e88e94ddf05de4c048304efba5010c3ae)
+
+---
+
+# Aula 13 - Aula prática
+
+_23-10-2019 (20:00/23h00 - G.0.08)_
+
+- Aula prática de apoio à realização do 1º trabalho prático.
+
+---

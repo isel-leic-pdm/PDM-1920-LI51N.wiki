@@ -1,5 +1,6 @@
 - [N1 - Formação dos grupos e criação dos repositórios no Github](#n1---forma%c3%a7%c3%a3o-dos-grupos-e-cria%c3%a7%c3%a3o-dos-reposit%c3%b3rios-no-github)
 - [N2 - Aula de 20/09](#n2---aula-de-2009)
+- [N3 - Calendário de discussões de PDM](#n3---calend%c3%a1rio-de-discuss%c3%b5es-de-pdm)
 
 
 ---
@@ -26,3 +27,10 @@ Nesse repositório, atribuir permissões de leitura ao user `lfalcao-isel` e de 
 Informo que hoje, 20/09, não vai haver aula de PDM.
 
 Solicita-se que os alunos usem o tempo da aula para continuar a realização dos Kotlin Koans.
+
+# N3 - Calendário de discussões de PDM
+
+<small>_08/01/2020_</small>
+
+Está disponível o [calendário de discussões](CalendárioDiscussões) de PDM.
+
